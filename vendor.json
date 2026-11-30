@@ -303,10 +303,10 @@
     "impeccable": {
       "source": "pbakaus/impeccable",
       "path": ".agents/skills/impeccable",
-      "commit": "88cfafae649164e6dc48b88d3c0c1bf6662eaade",
+      "commit": "4192acd317acc338a5e2a931eec6ba483af81698",
       "license": "Apache-2.0",
       "licenseFrom": "LICENSE",
-      "hash": "7a612b7194fa64f64fdf2f8a8ba11894d7b35cc6f1f3b56331315dc953ce9910",
+      "hash": "8885a64cd0d07a7466d2584d858659ff6842ff8e5d4b0b14ead786090686715d",
       "modified": false
     },
     "improve-animations": {
