@@ -222,10 +222,10 @@
     "gestures": {
       "source": "emilkowalski/skills",
       "path": "skills/gestures",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "3fea8f7b56ded89a8bd61c0b3942e6a2844e64ad",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "da320f530ad3667c386557d594e0f4ebe2c849a23503b597d4267c5aa3451a87",
+      "hash": "33832bbeb4fab112602edbc8dfd694aaa5b27b3baf889673a143b1ebbe8d78c9",
       "modified": false
     },
     "gsap-core": {
@@ -411,10 +411,10 @@
     "pick-ui-library": {
       "source": "emilkowalski/skills",
       "path": "skills/pick-ui-library",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "3fea8f7b56ded89a8bd61c0b3942e6a2844e64ad",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "4806d8a79522bf6b8edc9f11d32c4dcd47e883c7669461fbf8fe726c651e9342",
+      "hash": "70ce416935fd18e19d9aecf5d9bc3f01e571e32d7a2a9305da3f2c42adb224cc",
       "modified": false
     },
     "playwright-best-practices": {
