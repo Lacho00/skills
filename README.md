@@ -134,6 +134,31 @@ changes, run `npx skills update` in the project.
 | `workers-best-practices` | [cloudflare/skills](https://github.com/cloudflare/skills) | Apache-2.0 | Cloudflare Workers best practices for production applications |
 | `wrangler` | [cloudflare/skills](https://github.com/cloudflare/skills) | Apache-2.0 | Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc,… |
 
+### AWS
+
+Install the whole set into a project with `npx skills add Lacho00/skills --skill '*aws*'`
+(every name contains `aws`; no other skill here does).
+
+| Skill | Vendored from | Licence | What it does |
+|---|---|---|---|
+| `aws-billing-and-cost-management` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | Costs, budgets, Cost Explorer, Savings Plans and cost-optimization guidance |
+| `aws-cdk` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | Authors, deploys and troubleshoots AWS infrastructure with CDK in TypeScript or Python |
+| `aws-cloudformation` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | Authors, validates and troubleshoots CloudFormation templates with secure defaults |
+| `aws-compute` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | Provisions, scales and operates EC2 workloads: instance types, Graviton, Auto Scaling |
+| `aws-containers` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | Builds and deploys containerized workloads on EKS, ECS and related services |
+| `aws-database` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | Chooses, compares and operates AWS databases, routing to the service that fits |
+| `aws-deployment` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | CI/CD with CodePipeline, CodeBuild, CodeDeploy, CodeConnections and CodeArtifact |
+| `aws-iam` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | Verified corrections for IAM behaviours that agents often get wrong |
+| `aws-investigation` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | Investigates what happened in an AWS account from evidence already recorded there |
+| `aws-networking` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | Route 53, VPC, load balancing, CloudFront and other networking services |
+| `aws-observability` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | CloudWatch metrics, logs, alarms and root-cause investigation |
+| `aws-sdk-js-v3-usage` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | Correct usage of the AWS SDK for JavaScript v3 |
+| `aws-security` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | Security service suitability, coverage and cost: WAF, Network Firewall, GuardDuty and more |
+| `aws-serverless` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | Lambda, API Gateway, Step Functions and event-driven serverless designs |
+| `aws-storage` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | Selects and compares S3, EFS, FSx and EBS on cost, performance and durability |
+| `aws-well-architected-review` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | Full Well-Architected Framework review across every pillar |
+| `signing-in-to-aws` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Apache-2.0 | Gets CLI/SDK credentials with `aws login`, or creates an account with `aws signup` |
+
 ### SEO
 
 | Skill | Vendored from | Licence | What it does |

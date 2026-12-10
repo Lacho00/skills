@@ -102,6 +102,150 @@
       "hash": "3ebf4d6455cb1857939711de690d757253606865aa667cbe3678bc9067ebdf25",
       "modified": false
     },
+    "aws-billing-and-cost-management": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/aws-billing-and-cost-management",
+      "commit": "aad38c7b4267b5b283d6e572722fb7a64b8d8f5f",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "dcd55bf12c0b13787e9faf4bfffe3cf1a0f25076700db71721e8efcf3954a733",
+      "modified": false
+    },
+    "aws-cdk": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/aws-cdk",
+      "commit": "fe6cf8776cc2e9eeb782427950943b01dc0934a6",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "c68c1da866e00db96c43c9464a6615db13c0d4b08142fdd078a87a314a022d17",
+      "modified": false
+    },
+    "aws-cloudformation": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/aws-cloudformation",
+      "commit": "9dd9d8bbe14b1e2c569b36f7d463959ad6638436",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "c219971752785587dedf938c0632aba7a38593294e7c06cc39ae7bcfa0e13274",
+      "modified": false
+    },
+    "aws-compute": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/aws-compute",
+      "commit": "39040efc8754bc0115f3adfc91306a722f08cada",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "26d2af22258b4b786406081341cf184844c0272933c888d73a1c1e4ab5420b70",
+      "modified": false
+    },
+    "aws-containers": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/aws-containers",
+      "commit": "27309a78126ab0c93dce8bbc3ced324a1dbccae1",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "a7ec78964ae1ca0ccbeed2afce12565a6b61e61117c3603d2ae05e26c2d304e3",
+      "modified": false
+    },
+    "aws-database": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/aws-database",
+      "commit": "bc597f349fa19bb1b0be82178a4eacc74eafbaf2",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "263d174969f7907efd0918eb04f49cfcb444684ec7e25dd50482af94b7c5d29f",
+      "modified": false
+    },
+    "aws-deployment": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/aws-deployment",
+      "commit": "b33847dd218c6ceef176cd5efdcfff50560faf7d",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "71d4fe7a8733dec90b56ba8f46c7db6d3c3f531e1d9262ce185c0b21b83de5e3",
+      "modified": false
+    },
+    "aws-iam": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/aws-iam",
+      "commit": "1bed6fbe4a7a02adc50f8fbb432c7aa2db658ef8",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "728ca36f2d53eb8a485368f203e644917c87bedf417fdb6855ec24cf64f15f78",
+      "modified": false
+    },
+    "aws-investigation": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/aws-investigation",
+      "commit": "24865b67ffc305fc4e05c4097bc573d7a83037ca",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "a0ec8bd74374d32b70d5bbef13416bd8944fe57be3650ed1575f57ef58b5e5a2",
+      "modified": false
+    },
+    "aws-networking": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/aws-networking",
+      "commit": "21be51827deed37cb54af45601bad19cc71582c8",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "ce2f5ba7e053813372e3a92d752407a1ef46ae0149c2166f8370f55049cc03f1",
+      "modified": false
+    },
+    "aws-observability": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/aws-observability",
+      "commit": "b4b4e531d0ac570b0b9b3bf88d9d8479c6a85daa",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "0b3451df6a16a45868e1cab761d0b19727a80ead72f5cbde449838058a63aaa2",
+      "modified": false
+    },
+    "aws-sdk-js-v3-usage": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/aws-sdk-js-v3-usage",
+      "commit": "356c16a8029357733743244c5a81d1a912ddefa3",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "f50524e961d55e674eb07ab406d465fca61f8290a63b5e70a5885542d4c764f5",
+      "modified": false
+    },
+    "aws-security": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/aws-security",
+      "commit": "df2ab44e485b28358353d827e5ebafbe267cce9f",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "901d5d342b9cf2f4d47341b1a84f3845b0d2f64c36b5c465d212cb65c49bfdd9",
+      "modified": false
+    },
+    "aws-serverless": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/aws-serverless",
+      "commit": "a40fe381c28fb708a1133b85eef9cb59bc392c7f",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "5cc2d1a8ecb5c005e9632863f16833f195a13e9dedbe2b9b03a9234fd932ce6f",
+      "modified": false
+    },
+    "aws-storage": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/aws-storage",
+      "commit": "fb298e0b6bf2b308a3d2c212b2a09b9bace8e090",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "8dddda4242d61d399a0d147b689a6e0bb0812a94af89507ed1df21e9b0b47af9",
+      "modified": false
+    },
+    "aws-well-architected-review": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/aws-well-architected-review",
+      "commit": "c31bf85f757e2a561446d639cc8c6cecc3883c4a",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "06ebdad88ccb0b532aca0adb407c8b2a2e3b22b66fc7d36f6e8aaf6030e1e593",
+      "modified": false
+    },
     "break-ui": {
       "source": "emilkowalski/skills",
       "path": "skills/break-ui",
@@ -523,6 +667,15 @@
       "license": "MIT",
       "licenseFrom": "LICENSE.md",
       "hash": "b17bd42823f6e101134b0373e392e765fbb3307d39026f1fe71cd48a1e5a73bd",
+      "modified": false
+    },
+    "signing-in-to-aws": {
+      "source": "aws/agent-toolkit-for-aws",
+      "path": "skills/core-skills/signing-in-to-aws",
+      "commit": "54d1d560795417ffe576ddae1fffa23683ce2ca0",
+      "license": "Apache-2.0",
+      "licenseFrom": "LICENSE",
+      "hash": "98732f3d3118e017658efb9b2e74df41ecd040a6e46fe7f12d576c492f78c028",
       "modified": false
     },
     "socratic-tutor": {
