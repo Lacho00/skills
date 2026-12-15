@@ -573,19 +573,19 @@
     "prisma-cli": {
       "source": "prisma/skills",
       "path": "prisma-cli",
-      "commit": "b491588a44bfeb9e12771d6893a8c657cf85f1e3",
+      "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "db22230cd9e5a20eb220fef05a4ecc1a340b0285704a8d9dd6526689695654ed",
+      "hash": "6ee1501e5251d57f70ecf97990e17732f2bcae5b542079d400e0f38a4f54e309",
       "modified": false
     },
     "prisma-client-api": {
       "source": "prisma/skills",
       "path": "prisma-client-api",
-      "commit": "808913c1dac11dc425631c2454f7fcb2d5ade5ca",
+      "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "1dcd73b2ce46555217c35af1633bf8dcb65a196e1ba43dc1810061078b94c63c",
+      "hash": "5b399ecdce839e7025f133f48efc7339d411f9417b4a8c2dc8b9f7cb4a6285a7",
       "modified": false
     },
     "prototype": {
