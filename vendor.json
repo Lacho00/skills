@@ -663,10 +663,10 @@
     "shadcn": {
       "source": "shadcn-ui/ui",
       "path": "skills/shadcn",
-      "commit": "4233ed1caded8c38f4bc14b14afe1f93ebcaf966",
+      "commit": "1ce6afd323885eb1844bf4812f1555ca9dba01fc",
       "license": "MIT",
       "licenseFrom": "LICENSE.md",
-      "hash": "b17bd42823f6e101134b0373e392e765fbb3307d39026f1fe71cd48a1e5a73bd",
+      "hash": "e2d56012b0fbb4688f17ea2a14b97c04186f8dd25b6fdf9020a0c17fcd73aa78",
       "modified": false
     },
     "signing-in-to-aws": {
