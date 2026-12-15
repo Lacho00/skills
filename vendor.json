@@ -42,64 +42,64 @@
     "animate": {
       "source": "emilkowalski/skills",
       "path": "skills/animate",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "7e588e832acc0e515103548e18f0b38fb2b1a08d9217f32eec087a383aa865e4",
+      "hash": "03ee9519fdb2d18e6e869cf4b61543f05a7ea3714c77e498942f3936801a805f",
       "modified": false
     },
     "animate-expo": {
       "source": "emilkowalski/skills",
       "path": "skills/animate-expo",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "80f4d09b7d5bae2a158172b84af02076445e32af3035a32678d3a5ed13090c57",
+      "hash": "578533140e0c1df01d999dc14eaf084903b0463c783ac67058cbc2c4b1db2ccf",
       "modified": false
     },
     "animation-performance": {
       "source": "emilkowalski/skills",
       "path": "skills/animation-performance",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "28c5bf7bf0dfd619deaf97c5578824f1d8fc4777425b0503160989a0e0537c59",
+      "hash": "283568e6778e633cdaa9cf9b9544ad68d11d374f414bb507955f38c5473f588e",
       "modified": false
     },
     "animation-vocabulary": {
       "source": "emilkowalski/skills",
       "path": "skills/animation-vocabulary",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "bfb35dc149492936b258bd91fd74dc12cb0fe4ccfe5b7731e6ce92da646e5dc5",
+      "hash": "ca28e4edcc447ce70fae62cf5bcd765b335f844906254c21f399b459552c16e3",
       "modified": false
     },
     "apple-design": {
       "source": "emilkowalski/skills",
       "path": "skills/apple-design",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "dc405f6e4458822daa4a5b988fcfcf860031b689ceeae8b842b6e8d4c51fa2e5",
+      "hash": "1fb43571a2fd4b54a5d5286040cb50c035779acda26acd707df09b0ce4cce226",
       "modified": false
     },
     "ask-emil": {
       "source": "emilkowalski/skills",
       "path": "skills/ask-emil",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "6833d08ddedec526b8a3a16af75cd6538f6db302151e480efc7883725d7afbe2",
+      "hash": "546ac622719f267f5a628568e3031b5da18a34c0dc31e037e0072948932422fc",
       "modified": false
     },
     "ask-sonner": {
       "source": "emilkowalski/skills",
       "path": "skills/ask-sonner",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "3ebf4d6455cb1857939711de690d757253606865aa667cbe3678bc9067ebdf25",
+      "hash": "b38d669352371f88cfddd2ab534cca1089a5454262472d50072608bd80849476",
       "modified": false
     },
     "aws-billing-and-cost-management": {
@@ -249,19 +249,19 @@
     "break-ui": {
       "source": "emilkowalski/skills",
       "path": "skills/break-ui",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "2eb17e9b5e94fade3da604245df10d67374c0ef06d79740ee5caec5c92f20f74",
+      "hash": "21210a75cd90b49b127103cf6dba659530fdb2b8a4a86d30f6601c55f17d1efb",
       "modified": false
     },
     "choreograph": {
       "source": "emilkowalski/skills",
       "path": "skills/choreograph",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "9c3b841c535e325ba45106be5d148bac2db4052fe065e60002303f766442747e",
+      "hash": "df0b87cd0b92cb405e4a6a0281aac30eac59edb15b052c5fdd1cb4c6bb37fcb9",
       "modified": false
     },
     "cloudflare": {
@@ -339,19 +339,19 @@
     "emil-design-eng": {
       "source": "emilkowalski/skills",
       "path": "skills/emil-design-eng",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "c84af87720ec2a8b4e6f273bb1e46ad8ea85ab0499436cf767f5b50c033118fb",
+      "hash": "9afc53fc683f9c09a683a4389306a04aa6bc30a3558048a39c3271558d914598",
       "modified": false
     },
     "find-animation-opportunities": {
       "source": "emilkowalski/skills",
       "path": "skills/find-animation-opportunities",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "69bf93c75371670ca43a59a076c584b157ea70e4c0f380278ff114a4da7508eb",
+      "hash": "769f987b712cdfffdf565d290becfde3bc89fe5356d98d281d0757e0de0f2091",
       "modified": false
     },
     "frontend-design": {
@@ -366,10 +366,10 @@
     "gestures": {
       "source": "emilkowalski/skills",
       "path": "skills/gestures",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "da320f530ad3667c386557d594e0f4ebe2c849a23503b597d4267c5aa3451a87",
+      "hash": "88b8e155fd6a255d7274468f5c43a267f7ef84e126c84a5e4c755f9a950c28b6",
       "modified": false
     },
     "gsap-core": {
@@ -456,10 +456,10 @@
     "improve-animations": {
       "source": "emilkowalski/skills",
       "path": "skills/improve-animations",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "7bdbb17e496b6406af1d20d58a2367ab8ce2fc41dd7442a149202e79bca32fae",
+      "hash": "9dca8c96738a871c668f88a310d99f83e48d7d68219c6aac2b096a77b6ff4e58",
       "modified": false
     },
     "jetpack-compose-performance": {
@@ -483,10 +483,10 @@
     "learn-taste": {
       "source": "emilkowalski/skills",
       "path": "skills/learn-taste",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "951240f2017e312a92ff741aae1fd44b73db880672277b4c726a08760d02d08d",
+      "hash": "36634266be92acfe6ec79c2e5ab157d7ffba3233551ecff923d3bf39b08c4b59",
       "modified": false
     },
     "lenis": {
@@ -510,10 +510,10 @@
     "mobile-native": {
       "source": "emilkowalski/skills",
       "path": "skills/mobile-native",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "eb1685b3c620df5c5ac582a154469b905eb94c4aee43c14aabb00b40011c19f7",
+      "hash": "c1ababb765684dc2625ffd38135d427c4efe63f653208fb257fba8fbec494a54",
       "modified": false
     },
     "nextjs-app-router-patterns": {
@@ -555,10 +555,10 @@
     "pick-ui-library": {
       "source": "emilkowalski/skills",
       "path": "skills/pick-ui-library",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "4806d8a79522bf6b8edc9f11d32c4dcd47e883c7669461fbf8fe726c651e9342",
+      "hash": "655293d7c6b075816f5dd877ff06c5b2a717fea90bed418087d269a78887e6a9",
       "modified": false
     },
     "playwright-best-practices": {
@@ -591,19 +591,19 @@
     "prototype": {
       "source": "emilkowalski/skills",
       "path": "skills/prototype",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "dbd54d32370995fc370333f9296fa22e0c829821dc6b36b0a2df1e980963d497",
+      "hash": "f609177e2d60b3579ecd6bb777bd404d2e6bdf97e2a2456978530362afcfef4b",
       "modified": false
     },
     "remove-animations": {
       "source": "emilkowalski/skills",
       "path": "skills/remove-animations",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "a72710c30ab8a5b2d1f31f084b4e9a09e5da21d55f914cce36e26e9637d6ed71",
+      "hash": "60575daf1f72d5acad15f6946b6abb2821ba2c85c1491e8903dbd6bba3240dd3",
       "modified": false
     },
     "research-synthesis": {
@@ -618,10 +618,10 @@
     "review-animations": {
       "source": "emilkowalski/skills",
       "path": "skills/review-animations",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "377831d66ed12cc8dbba95fdc26113b2fba239cf039470d68aac90167997ec7f",
+      "hash": "bf3cc8e4cab2e424fee21e9a60498e1e92af0ba0325ad8617c8caa922d993735",
       "modified": false
     },
     "security-audit": {
@@ -915,10 +915,10 @@
     "write-swift": {
       "source": "emilkowalski/skills",
       "path": "skills/write-swift",
-      "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+      "commit": "5feb47473c2b4f0b160c7d82f5361e0669e6864f",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "31527d5583924e1aad00007dfe324e12102eae7d142f9a072f7124d206854e02",
+      "hash": "d17b8ad770017915fd21336282ec7629bb3a4740452c4b9b1a043d4bba0fef44",
       "modified": false
     }
   }
