@@ -267,10 +267,10 @@
     "cloudflare": {
       "source": "cloudflare/skills",
       "path": "skills/cloudflare",
-      "commit": "ff191de7d903788eceaf516a514ae7d3b56b924a",
+      "commit": "d1b6ab277bdf0f94aceec27d697b67a1df4a2e4d",
       "license": "Apache-2.0",
       "licenseFrom": "LICENSE",
-      "hash": "e61f3a25f6d99f342f73fee338781b2215f4f28712eac45b8b42127da17f97cb",
+      "hash": "71ca7bbd16f3fa4511b872f007794156038616880329b761fc49a6395b22cfea",
       "modified": false
     },
     "compose-animations": {
@@ -897,19 +897,19 @@
     "workers-best-practices": {
       "source": "cloudflare/skills",
       "path": "skills/workers-best-practices",
-      "commit": "c9a7335f7e82b701108d4bdb17d7fbaab163cbd2",
+      "commit": "d1b6ab277bdf0f94aceec27d697b67a1df4a2e4d",
       "license": "Apache-2.0",
       "licenseFrom": "LICENSE",
-      "hash": "8611733d093a292f4d00bc35362e5a43b3bf3f07ce6268396d12fb9774e90b07",
+      "hash": "01d713242b15ee0d7f88b7ca862941ff1a5eb70b8286b464fdd1a8c1765bddfa",
       "modified": false
     },
     "wrangler": {
       "source": "cloudflare/skills",
       "path": "skills/wrangler",
-      "commit": "29de2b2f187f5ddbcbac048d1a480298e76d619a",
+      "commit": "d1b6ab277bdf0f94aceec27d697b67a1df4a2e4d",
       "license": "Apache-2.0",
       "licenseFrom": "LICENSE",
-      "hash": "99799eeb8ed948ad385090a14ff2fd5015842b1f6c3e28ffa8a09f0ddb0d6c84",
+      "hash": "4ba7cfc447d74671497cb8bc49bbe3c8f9737825ecfefe5ea466dbbc74462ca2",
       "modified": false
     },
     "write-swift": {
