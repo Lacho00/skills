@@ -627,10 +627,10 @@
     "security-audit": {
       "source": "cloudflare/security-audit-skill",
       "path": "skills/security-audit",
-      "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+      "commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "33c65c52b194bff0f0f5098bc4d892e3b2da0cf98f711c1ff96fe1b1d852abed",
+      "hash": "b493384be07ccfc23e15d475345680ea131792cb5d8e05545d3299fe8c90bae2",
       "modified": false
     },
     "security-best-practices": {
