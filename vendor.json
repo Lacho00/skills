@@ -321,10 +321,10 @@
     "design-taste-frontend": {
       "source": "leonxlnx/taste-skill",
       "path": "skills/taste-skill",
-      "commit": "b900a8075fd7a2449bd6f414a2ae79657e95363c",
+      "commit": "8c8be5a24a8a75e803079bdc9424bafc6dd89e0b",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "cdc03ad12f11a518fc62296488c73f4dd48020f5fe36696ff2004d537860e3a2",
+      "hash": "41ddc0cba7678d8676f52d9308f9b172295dd18ea578fed9117fefd4818cf1ef",
       "modified": false
     },
     "edge-to-edge": {
