@@ -255,6 +255,15 @@
       "hash": "2eb17e9b5e94fade3da604245df10d67374c0ef06d79740ee5caec5c92f20f74",
       "modified": false
     },
+    "capacitor-app-development": {
+      "source": "capawesome-team/skills",
+      "path": "skills/capacitor-app-development",
+      "commit": "18cf2f3c21e64701522fbf06afe9b7bc5cb42070",
+      "license": "MIT",
+      "licenseFrom": "LICENSE",
+      "hash": "7e70b7c968d256ee94979aad74fca6371f190e1656bb58da9ca1ee6126888423",
+      "modified": false
+    },
     "choreograph": {
       "source": "emilkowalski/skills",
       "path": "skills/choreograph",

@@ -35,6 +35,7 @@ changes, run `npx skills update` in the project.
 
 | Skill | Vendored from | Licence | What it does |
 |---|---|---|---|
+| `capacitor-app-development` | [capawesome-team/skills](https://github.com/capawesome-team/skills) | MIT | Capacitor apps: CLI, configuration, system bars and safe areas, deep links, storage, files, security, Android and iOS troubleshooting |
 | `creative-portfolio-resume` | [paramchoudhary/resumeskills](https://github.com/paramchoudhary/resumeskills) | MIT | Balance visual design with ATS compatibility for creative roles |
 | `electron-security` | [ShieldNet-360/secure-vibe](https://github.com/ShieldNet-360/secure-vibe) | MIT | Hardens Electron apps: renderer isolation, IPC and preload surface, navigation guards, `openExternal`, fuses, token storage |
 | `playwright-best-practices` | [currents-dev/playwright-best-practices-skill](https://github.com/currents-dev/playwright-best-practices-skill) | MIT | Playwright tests, flaky tests, Page Object Model, CI |
