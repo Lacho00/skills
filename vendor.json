@@ -21,10 +21,10 @@
     "ai-seo": {
       "source": "coreyhaines31/marketingskills",
       "path": "skills/ai-seo",
-      "commit": "71b8044dc40df7878563e297f77d0241d99d8795",
+      "commit": "8ea2d17c987deee36edf9bb289988c6c7c30b798",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "7d2e33d7183b70cf8f275a5a3d0d5ef85567fa34620dd58f7991340c841d02c3",
+      "hash": "1a4e43cbbec562462f48eb2422d9bd530daadb78d5648374bc4dce6c337992a0",
       "modified": false
     },
     "android-cli": {
@@ -663,10 +663,10 @@
     "seo-audit": {
       "source": "coreyhaines31/marketingskills",
       "path": "skills/seo-audit",
-      "commit": "fe0678517ee73d4a4876ddbe57e43b252e87a384",
+      "commit": "d9fcfab83f6fe2dc3e365f8bb1466b010316518f",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "685809beca3461199c2285b5cea264044446c6cf84e7bbde822e3fb55fcabcf5",
+      "hash": "87fcfc33923cc5114f3d6d0caabdbca83f473da89f4db36dc568dfb75f8c450c",
       "modified": false
     },
     "shadcn": {
