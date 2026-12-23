@@ -36,6 +36,7 @@ changes, run `npx skills update` in the project.
 | Skill | Vendored from | Licence | What it does |
 |---|---|---|---|
 | `creative-portfolio-resume` | [paramchoudhary/resumeskills](https://github.com/paramchoudhary/resumeskills) | MIT | Balance visual design with ATS compatibility for creative roles |
+| `electron-security` | [ShieldNet-360/secure-vibe](https://github.com/ShieldNet-360/secure-vibe) | MIT | Hardens Electron apps: renderer isolation, IPC and preload surface, navigation guards, `openExternal`, fuses, token storage |
 | `playwright-best-practices` | [currents-dev/playwright-best-practices-skill](https://github.com/currents-dev/playwright-best-practices-skill) | MIT | Playwright tests, flaky tests, Page Object Model, CI |
 | `security-audit` | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | MIT | Security guidance and vulnerability review for codebases, APIs, services, CLI tools,… |
 | `security-best-practices` | [openai/skills](https://github.com/openai/skills) | Apache-2.0 | Language- and framework-specific secure-coding review (Python, JS/TS, Go): best-practice reports and secure-by-default code |
