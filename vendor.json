@@ -546,19 +546,19 @@
     "odoo-qweb-templates": {
       "source": "sickn33/agentic-awesome-skills",
       "path": "skills/odoo-qweb-templates",
-      "commit": "bbfc66fe61e8b6ced7d38481c47600e8ac9b8eea",
+      "commit": "9a276e9b7b0687fd1975a44faa856c54e8b85b53",
       "license": "MIT",
-      "licenseFrom": "LICENSE",
-      "hash": "a1c1da54e8d2cf5013511106e8e5dae84a0c685d33438fed3329102931e937b2",
+      "licenseFrom": "skills/odoo-qweb-templates/LICENSE",
+      "hash": "0dbc76f950f6442b51e3ba20fb5d9107aeee5522a98fd54473b486ce3e89b059",
       "modified": false
     },
     "odoo-rpc-api": {
       "source": "sickn33/agentic-awesome-skills",
       "path": "skills/odoo-rpc-api",
-      "commit": "bbfc66fe61e8b6ced7d38481c47600e8ac9b8eea",
+      "commit": "9a276e9b7b0687fd1975a44faa856c54e8b85b53",
       "license": "MIT",
-      "licenseFrom": "LICENSE",
-      "hash": "66dfcd3e4a5408cdb9da8cd9f3a794eb526c567b42c05c87041a8392fbea6bd8",
+      "licenseFrom": "skills/odoo-rpc-api/LICENSE",
+      "hash": "74ecd32b09c2002c5b3038a72ab06b90c1ea2005a2b60901ce7669731e648cfb",
       "modified": false
     },
     "pick-ui-library": {
