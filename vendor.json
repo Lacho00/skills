@@ -33,10 +33,10 @@
       "allowInstall": [
         "https://dl.google.com/android/cli/"
       ],
-      "commit": "88664edd340aef678a1517617e76e46d67d35527",
+      "commit": "a1a783a21d0ca76a5b2ff5d440d180fe3276a8c4",
       "license": "Apache-2.0",
       "licenseFrom": "LICENSE.txt",
-      "hash": "54d29e935b0a69535b3adaab3e5d4ad0a5aaa21dc8535c6df573cd3d852f1b15",
+      "hash": "08b71ab3c1b07146b9f8c70fdae876bc452f9305b7b6ff15f0a7f2cc70b61a0f",
       "modified": false
     },
     "animate": {
@@ -474,10 +474,10 @@
     "jetpack-compose-performance": {
       "source": "android/skills",
       "path": "jetpack-compose/jetpack-compose-performance",
-      "commit": "34a817fa0efa641e625f5d7f56eea31f547c95dd",
+      "commit": "e54221318617cc3ebfdc9817bb72f24d68f029bc",
       "license": "Apache-2.0",
       "licenseFrom": "LICENSE.txt",
-      "hash": "f837a9a9d27c9475ba342f29ef11ae97106b818000b50ab32f726783364329d5",
+      "hash": "00d6aa2dbe5831a0f7baef74031ffb907cfcf33d5bb2aecd8841194fc66efc9b",
       "modified": false
     },
     "k12-lesson-plan-creation": {
