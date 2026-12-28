@@ -258,10 +258,10 @@
     "capacitor-app-development": {
       "source": "capawesome-team/skills",
       "path": "skills/capacitor-app-development",
-      "commit": "18cf2f3c21e64701522fbf06afe9b7bc5cb42070",
+      "commit": "4c33089b8f0eda2bf6fa82c49b15559193aa5e7c",
       "license": "MIT",
       "licenseFrom": "LICENSE",
-      "hash": "7e70b7c968d256ee94979aad74fca6371f190e1656bb58da9ca1ee6126888423",
+      "hash": "09c06fc7a1f66d240e0bed93cbaaa2a841ca70fee57fa1b8d774f45576bcf139",
       "modified": false
     },
     "choreograph": {
