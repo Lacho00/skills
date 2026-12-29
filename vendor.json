@@ -168,10 +168,10 @@
     "aws-iam": {
       "source": "aws/agent-toolkit-for-aws",
       "path": "skills/core-skills/aws-iam",
-      "commit": "1bed6fbe4a7a02adc50f8fbb432c7aa2db658ef8",
+      "commit": "c670ff7a62ed28cd0dc3eac93ea39adbe84b26f2",
       "license": "Apache-2.0",
       "licenseFrom": "LICENSE",
-      "hash": "728ca36f2d53eb8a485368f203e644917c87bedf417fdb6855ec24cf64f15f78",
+      "hash": "50d0530c0ec6ba3af3e2656b3b8d4d8e738c8b05b4788ed4ab9b55ef12b5e7d6",
       "modified": false
     },
     "aws-investigation": {
